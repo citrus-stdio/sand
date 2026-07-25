@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bfd1vcybdb02"]
+
+[ext_resource type="Script" uid="uid://cpfj6mjapphu1" path="res://scripts/newshader.gd" id="1_asf8p"]
+
+[node name="newshader" type="Node2D" unique_id=1769887630]
+script = ExtResource("1_asf8p")

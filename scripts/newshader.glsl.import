@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://cro1rabwon82j"
+path="res://.godot/imported/newshader.glsl-6bdf578ce4e945b4e0fa931715cb4d2d.res"
+
+[deps]
+
+source_file="res://scripts/newshader.glsl"
+dest_files=["res://.godot/imported/newshader.glsl-6bdf578ce4e945b4e0fa931715cb4d2d.res"]
+
+[params]
+

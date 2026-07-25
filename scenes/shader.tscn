@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://l0vbpdr4duhi"]
+
+[ext_resource type="Script" uid="uid://dsrpfvwwva8j2" path="res://scripts/shader.gd" id="1_w76l2"]
+[ext_resource type="Shader" uid="uid://blbxkkobyn8a5" path="res://scripts/shader.gdshader" id="2_678pj"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5srlr"]
+shader = ExtResource("2_678pj")
+
+[node name="shader" type="Node2D" unique_id=1017456063]
+script = ExtResource("1_w76l2")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2089617796]
+material = SubResource("ShaderMaterial_5srlr")
+offset_right = 1024.0
+offset_bottom = 1024.0

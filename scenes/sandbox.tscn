@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://vum25vy7oign"]
+
+[ext_resource type="PackedScene" uid="uid://l0vbpdr4duhi" path="res://scenes/shader.tscn" id="1_2ddto"]
+
+[node name="sandbox" type="Node2D" unique_id=798239071]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1870029529]
+
+[node name="shader" parent="." unique_id=1017456063 instance=ExtResource("1_2ddto")]
+position = Vector2(-59.000015, -49.000008)
+scale = Vector2(0.1, 0.1)
